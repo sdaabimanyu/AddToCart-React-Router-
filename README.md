@@ -1,16 +1,98 @@
-# React + Vite
+# Modal Shop – React Shopping Cart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Description
 
-Currently, two official plugins are available:
+Modal Shop is a simple e-commerce style web application built using **ReactJS**.
+It fetches product data from the **Fake Store API** and allows users to browse products, add them to a shopping cart, adjust quantities, and view the final order summary with a discount applied.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The application demonstrates core React concepts such as **component-based architecture, state management, routing, and dynamic UI updates**.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+* Fetch products from the **Fake Store API**
+* Display products in a responsive grid layout
+* Add products to the cart
+* Prevent duplicate products from being added
+* Remove items from the cart
+* Increase or decrease product quantity
+* Dynamic price calculation based on quantity
+* Automatic **10% discount applied to total price**
+* Separate **Product Page and Cart Page** using React Router
+* Responsive layout for different screen sizes
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Technologies Used
+
+* ReactJS
+* React Router DOM
+* JavaScript (ES6+)
+* Tailwind CSS
+* Fake Store API
+
+---
+
+## Project Structure
+
+```
+src/
+ ├── components/
+ │   ├── Header/
+ │   │   └── Header.jsx
+ │   ├── ProductCard/
+ │   │   └── ProductCard.jsx
+ │   └── Cart/
+ │       └── Cart.jsx
+ │
+ ├── App.jsx
+ └── main.jsx
+```
+
+---
+
+## How to Run the Project
+
+1. Clone the repository
+
+```
+git clone <repository-url>
+```
+
+2. Navigate to the project folder
+
+```
+cd project-folder
+```
+
+3. Install dependencies
+
+```
+npm install
+```
+
+4. Start the development server
+
+```
+npm run dev
+```
+
+5. Open the app in your browser
+
+```
+http://localhost:5173
+```
+
+---
+
+## API Used
+
+Fake Store API
+https://fakestoreapi.com/
+
+---
+
+## Author
+
+Abimanyu S
